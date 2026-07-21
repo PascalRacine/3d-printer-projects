@@ -1,4 +1,7 @@
 Another toolhead mod for the ender 3
+Some would say this is useless since cpap blowers are around.
+I would argue i made a toolhead with a bigass fan.
+
 Based on the microsiss ng backplate for the ender 3.
 https://store.micro-swiss.com/products/micro-swiss-ng-direct-drive-extruder-adaptation-plate-for-creality-cr-10-ender-3-printers?_pos=16&_sid=5d942b680&_ss=r
 or
