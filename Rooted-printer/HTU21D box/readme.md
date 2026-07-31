@@ -29,3 +29,9 @@ sensor_type: HTU21D
 i2c_mcu: RpiHTU21D
 i2c_bus: i2c0b
 i2c_address: 64
+
+<img width="464" height="870" alt="image" src="https://github.com/user-attachments/assets/0ea7baf9-5396-490a-b6c5-c49091b8fd08" />
+
+<img width="514" height="723" alt="image" src="https://github.com/user-attachments/assets/55de8757-b8e6-4837-9352-40c6629c6fff" />
+
+
