@@ -17,3 +17,15 @@ print flat with abs, insert the heatset.
 <img width="1067" height="586" alt="image" src="https://github.com/user-attachments/assets/39bfa07c-396d-468c-81ac-ae05ffff80a6" />
 
 flash the rpi with klipper as an added MCU and voila... bonus if you have kalico and set it has non-critical mcu
+
+because it's using pin 4 and 5, here's the configuration:
+
+[mcu RpiHTU21D]
+serial: /dev/serial/by-id/usb-Klipper_rp2040_5054316541197C9C-if00
+is_non_critical: true 
+
+[temperature_sensor chamber_hum+temp]
+sensor_type: HTU21D
+i2c_mcu: RpiHTU21D
+i2c_bus: i2c0b
+i2c_address: 64
