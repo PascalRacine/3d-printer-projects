@@ -8,4 +8,12 @@ adafruit HDU21D sensor:
 https://www.digikey.ca/en/products/detail/adafruit-industries-llc/1899/5353663
 rpi 2040:
 https://www.amazon.ca/RP2040-Zero-High-Performance-Pico-Like-Microcontroller-Castellated/dp/B0CXQ6NLZY
+2X m2.5 heatset inserts
+2X m4 screws for 2020 mount
+2X M4 hammer or T nut for 2020 mount
+2X 8mm m2.5 screw
 
+print flat with abs, insert the heatset.
+<img width="1067" height="586" alt="image" src="https://github.com/user-attachments/assets/39bfa07c-396d-468c-81ac-ae05ffff80a6" />
+
+flash the rpi with klipper as an added MCU and voila... bonus if you have kalico and set it has non-critical mcu
